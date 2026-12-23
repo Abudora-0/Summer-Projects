@@ -189,7 +189,7 @@ Muhammad Abdullah, Lahore, Pakistan.
 
 [GitHub](https://github.com/Abudora-0) ·
 [LinkedIn](https://www.linkedin.com/in/m-abdullah-94367b3a1/) ·
-[m.abdullah21306@gmail.com](mailto:m.abdullah21306@gmail.com)
+[abudora.dev@gmail.com](mailto:abudora.dev@gmail.com)
 
 ## License
 

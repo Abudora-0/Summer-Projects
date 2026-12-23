@@ -75,9 +75,9 @@ export function CommandPalette() {
       {
         id: "a-email",
         label: "Send an email",
-        hint: "m.abdullah21306@gmail.com",
+        hint: "abudora.dev@gmail.com",
         group: "Actions",
-        run: () => window.location.assign("mailto:m.abdullah21306@gmail.com"),
+        run: () => window.location.assign("mailto:abudora.dev@gmail.com"),
       },
     ];
 

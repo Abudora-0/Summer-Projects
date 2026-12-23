@@ -12,7 +12,7 @@ import {
   MailIcon,
 } from "@/components/icons";
 
-const EMAIL = "m.abdullah21306@gmail.com";
+const EMAIL = "abudora.dev@gmail.com";
 
 /*
  * There is no backend here, so a contact form would be a lie. Instead the

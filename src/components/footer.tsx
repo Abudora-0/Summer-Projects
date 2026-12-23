@@ -23,7 +23,7 @@ const SOCIALS = [
     href: "https://www.linkedin.com/in/m-abdullah-94367b3a1/",
     Icon: LinkedinIcon,
   },
-  { label: "Email", href: "mailto:m.abdullah21306@gmail.com", Icon: MailIcon },
+  { label: "Email", href: "mailto:abudora.dev@gmail.com", Icon: MailIcon },
 ];
 
 function Column({
